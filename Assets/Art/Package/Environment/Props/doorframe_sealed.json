@@ -1,0 +1,27 @@
+{
+ "image": "doorframe_sealed.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 36,
+ "frame_h": 52,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "doorframe_sealed",
+   "x": 0,
+   "y": 0,
+   "w": 36,
+   "h": 52,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

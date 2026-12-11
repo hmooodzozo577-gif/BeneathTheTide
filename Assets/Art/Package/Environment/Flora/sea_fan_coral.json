@@ -1,0 +1,27 @@
+{
+ "image": "sea_fan_coral.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 26,
+ "frame_h": 26,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "sea_fan_coral",
+   "x": 0,
+   "y": 0,
+   "w": 26,
+   "h": 26,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

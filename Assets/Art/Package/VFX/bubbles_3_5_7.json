@@ -1,0 +1,49 @@
+{
+ "image": "bubbles_3_5_7.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 9,
+ "frame_h": 9,
+ "columns": 3,
+ "rows": 1,
+ "frames": 3,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "bubble_s",
+   "x": 0,
+   "y": 0,
+   "w": 9,
+   "h": 9,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_m",
+   "x": 9,
+   "y": 0,
+   "w": 9,
+   "h": 9,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_l",
+   "x": 18,
+   "y": 0,
+   "w": 9,
+   "h": 9,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

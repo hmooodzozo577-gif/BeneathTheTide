@@ -1,0 +1,82 @@
+{
+ "image": "pressure_bar_0-5.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 44,
+ "frame_h": 10,
+ "columns": 1,
+ "rows": 6,
+ "frames": 6,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "pressure_bar_0",
+   "x": 0,
+   "y": 0,
+   "w": 44,
+   "h": 10,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_bar_1",
+   "x": 0,
+   "y": 10,
+   "w": 44,
+   "h": 10,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_bar_2",
+   "x": 0,
+   "y": 20,
+   "w": 44,
+   "h": 10,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_bar_3",
+   "x": 0,
+   "y": 30,
+   "w": 44,
+   "h": 10,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_bar_4",
+   "x": 0,
+   "y": 40,
+   "w": 44,
+   "h": 10,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_bar_5",
+   "x": 0,
+   "y": 50,
+   "w": 44,
+   "h": 10,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

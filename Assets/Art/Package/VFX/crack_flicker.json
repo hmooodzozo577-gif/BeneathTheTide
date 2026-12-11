@@ -1,0 +1,60 @@
+{
+ "image": "crack_flicker.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 32,
+ "frame_h": 32,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": 8,
+ "loop": true,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "crack_flicker_00",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "crack_flicker_01",
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "crack_flicker_02",
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "crack_flicker_03",
+   "x": 96,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

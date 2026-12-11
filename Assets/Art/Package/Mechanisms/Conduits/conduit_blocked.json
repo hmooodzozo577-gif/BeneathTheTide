@@ -1,0 +1,181 @@
+{
+ "image": "conduit_blocked.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 16,
+ "frame_h": 16,
+ "columns": 15,
+ "rows": 1,
+ "frames": 15,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "conduit_blocked_m1",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m2",
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m3",
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m4",
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m5",
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m6",
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m7",
+   "x": 96,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m8",
+   "x": 112,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m9",
+   "x": 128,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m10",
+   "x": 144,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m11",
+   "x": 160,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m12",
+   "x": 176,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m13",
+   "x": 192,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m14",
+   "x": 208,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "conduit_blocked_m15",
+   "x": 224,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

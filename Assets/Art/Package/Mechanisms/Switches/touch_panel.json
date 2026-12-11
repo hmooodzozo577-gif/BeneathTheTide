@@ -1,0 +1,60 @@
+{
+ "image": "touch_panel.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 28,
+ "frame_h": 28,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "touch_inactive",
+   "x": 0,
+   "y": 0,
+   "w": 28,
+   "h": 28,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "touch_active",
+   "x": 28,
+   "y": 0,
+   "w": 28,
+   "h": 28,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "touch_blocked",
+   "x": 56,
+   "y": 0,
+   "w": 28,
+   "h": 28,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "touch_unstable",
+   "x": 84,
+   "y": 0,
+   "w": 28,
+   "h": 28,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

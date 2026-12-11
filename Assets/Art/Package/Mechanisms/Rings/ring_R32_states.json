@@ -1,0 +1,60 @@
+{
+ "image": "ring_R32_states.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 72,
+ "frame_h": 72,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "ring_R32_inactive",
+   "x": 0,
+   "y": 0,
+   "w": 72,
+   "h": 72,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "ring_R32_active",
+   "x": 72,
+   "y": 0,
+   "w": 72,
+   "h": 72,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "ring_R32_blocked",
+   "x": 144,
+   "y": 0,
+   "w": 72,
+   "h": 72,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "ring_R32_unstable",
+   "x": 216,
+   "y": 0,
+   "w": 72,
+   "h": 72,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

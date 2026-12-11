@@ -1,0 +1,38 @@
+{
+ "image": "seal_door.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 36,
+ "frame_h": 52,
+ "columns": 2,
+ "rows": 1,
+ "frames": 2,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "seal_door_locked",
+   "x": 0,
+   "y": 0,
+   "w": 36,
+   "h": 52,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "seal_door_open",
+   "x": 36,
+   "y": 0,
+   "w": 36,
+   "h": 52,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

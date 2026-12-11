@@ -1,0 +1,71 @@
+{
+ "image": "artifacts.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 24,
+ "frame_h": 24,
+ "columns": 5,
+ "rows": 1,
+ "frames": 5,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "artifact_caliper",
+   "x": 0,
+   "y": 0,
+   "w": 24,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "artifact_vessel",
+   "x": 24,
+   "y": 0,
+   "w": 24,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "artifact_tuning_key",
+   "x": 48,
+   "y": 0,
+   "w": 24,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "artifact_ring_fragment",
+   "x": 72,
+   "y": 0,
+   "w": 24,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "artifact_shard",
+   "x": 96,
+   "y": 0,
+   "w": 24,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

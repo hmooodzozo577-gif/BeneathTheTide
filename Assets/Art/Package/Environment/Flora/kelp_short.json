@@ -1,0 +1,27 @@
+{
+ "image": "kelp_short.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 18,
+ "frame_h": 28,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "kelp_short",
+   "x": 0,
+   "y": 0,
+   "w": 18,
+   "h": 28,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

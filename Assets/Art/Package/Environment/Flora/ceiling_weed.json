@@ -1,0 +1,27 @@
+{
+ "image": "ceiling_weed.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 18,
+ "frame_h": 30,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "top",
+ "slices": [
+  {
+   "name": "ceiling_weed",
+   "x": 0,
+   "y": 0,
+   "w": 18,
+   "h": 30,
+   "pivot": [
+    0.5,
+    1.0
+   ]
+  }
+ ]
+}

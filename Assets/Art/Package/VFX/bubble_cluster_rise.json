@@ -1,0 +1,104 @@
+{
+ "image": "bubble_cluster_rise.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 16,
+ "frame_h": 32,
+ "columns": 8,
+ "rows": 1,
+ "frames": 8,
+ "fps": 8,
+ "loop": true,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "bubble_cluster_rise_00",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_cluster_rise_01",
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_cluster_rise_02",
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_cluster_rise_03",
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_cluster_rise_04",
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_cluster_rise_05",
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_cluster_rise_06",
+   "x": 96,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_cluster_rise_07",
+   "x": 112,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

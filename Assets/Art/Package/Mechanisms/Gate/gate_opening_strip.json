@@ -1,0 +1,104 @@
+{
+ "image": "gate_opening_strip.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 160,
+ "frame_h": 200,
+ "columns": 8,
+ "rows": 1,
+ "frames": 8,
+ "fps": 8,
+ "loop": false,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "gate_opening_strip_00",
+   "x": 0,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_opening_strip_01",
+   "x": 160,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_opening_strip_02",
+   "x": 320,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_opening_strip_03",
+   "x": 480,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_opening_strip_04",
+   "x": 640,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_opening_strip_05",
+   "x": 800,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_opening_strip_06",
+   "x": 960,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_opening_strip_07",
+   "x": 1120,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

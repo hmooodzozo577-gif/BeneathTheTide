@@ -1,0 +1,60 @@
+{
+ "image": "sparkle_pickup.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 11,
+ "frame_h": 11,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": 8,
+ "loop": true,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "sparkle_pickup_00",
+   "x": 0,
+   "y": 0,
+   "w": 11,
+   "h": 11,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "sparkle_pickup_01",
+   "x": 11,
+   "y": 0,
+   "w": 11,
+   "h": 11,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "sparkle_pickup_02",
+   "x": 22,
+   "y": 0,
+   "w": 11,
+   "h": 11,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "sparkle_pickup_03",
+   "x": 33,
+   "y": 0,
+   "w": 11,
+   "h": 11,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

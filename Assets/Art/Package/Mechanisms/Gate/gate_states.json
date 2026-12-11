@@ -1,0 +1,60 @@
+{
+ "image": "gate_states.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 160,
+ "frame_h": 200,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "gate_closed",
+   "x": 0,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_locked",
+   "x": 160,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_aligned",
+   "x": 320,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "gate_open",
+   "x": 480,
+   "y": 0,
+   "w": 160,
+   "h": 200,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

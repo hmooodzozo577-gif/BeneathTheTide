@@ -1,0 +1,49 @@
+{
+ "image": "core_stem_states.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 44,
+ "frame_h": 150,
+ "columns": 3,
+ "rows": 1,
+ "frames": 3,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "stem_active",
+   "x": 0,
+   "y": 0,
+   "w": 44,
+   "h": 150,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "stem_unstable",
+   "x": 44,
+   "y": 0,
+   "w": 44,
+   "h": 150,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "stem_sealed",
+   "x": 88,
+   "y": 0,
+   "w": 44,
+   "h": 150,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1a61e39a9f58a044ae4eca7c39f03bd, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: BeneathTheTide.Runtime::BeneathTheTide.AudioLibrary
+  ambience: {fileID: 8300000, guid: dc51921aeb105ae439bec2a98f7de3a8, type: 3}
+  rumble: {fileID: 8300000, guid: 8e8fe91894c57f14aa51f4b3f77aeda5, type: 3}
+  musicMenu: {fileID: 8300000, guid: caa3abcb4542e214d98d9d2978a2066e, type: 3}
+  musicStage:
+  - {fileID: 8300000, guid: 3e0a8698018b70b49bd11992fb50ca09, type: 3}
+  - {fileID: 8300000, guid: fcce421c52f839d4c85c62d9cd558f04, type: 3}
+  - {fileID: 8300000, guid: 7eb21c07af8ff5d4ebe68efad3f9e9ac, type: 3}
+  musicEndingRestore: {fileID: 8300000, guid: 52408aec55365974aac3789ce169bf3b, type: 3}
+  musicEndingSeal: {fileID: 8300000, guid: 7afc61830b9fefe41a608a5b19ddd426, type: 3}
+  swim: {fileID: 8300000, guid: da52b8fd739058543b516437c2c6b5d1, type: 3}
+  interact: {fileID: 8300000, guid: 9967302bf4cf6fc499de62a434cdedaa, type: 3}
+  ringTurn: {fileID: 8300000, guid: bc99a480b328f4e42bb559cbd80ad541, type: 3}
+  mechMove: {fileID: 8300000, guid: f5176bf8a9ad6aa44bfa931fb354094a, type: 3}
+  activate: {fileID: 8300000, guid: 53c9b91a2c325084e9eddcb944da6ae5, type: 3}
+  solve: {fileID: 8300000, guid: 0eac4ff35179b76418fa565b27955119, type: 3}
+  wrong: {fileID: 8300000, guid: ac6fa2de33fd7b54aa2140ef99d8df1d, type: 3}
+  gateOpen: {fileID: 8300000, guid: dc46682996b10b7439aca2ae980fce43, type: 3}
+  checkpoint: {fileID: 8300000, guid: 8126b950a839814439d2776f07262efe, type: 3}
+  uiClick: {fileID: 8300000, guid: 10001d0c5e1a46b489c8b734729c4e1d, type: 3}
+  stageComplete: {fileID: 8300000, guid: 414d38ec54796b349ae7c58f95219ecc, type: 3}
+  discovery: {fileID: 8300000, guid: fd68b8140d31fc64094fbc706daac372, type: 3}
+  valveOpen: {fileID: 8300000, guid: f72bef96c58a5e2428e16c6838e66fea, type: 3}
+  valveClose: {fileID: 8300000, guid: 2dd1d4a3debd4b745ba8edd3d05860de, type: 3}
+  bubble: {fileID: 8300000, guid: 801447c4318e40046885c1166f5f8458, type: 3}

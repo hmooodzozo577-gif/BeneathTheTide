@@ -1,0 +1,27 @@
+{
+ "image": "rubble_a.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 20,
+ "frame_h": 10,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "rubble_a",
+   "x": 0,
+   "y": 0,
+   "w": 20,
+   "h": 10,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

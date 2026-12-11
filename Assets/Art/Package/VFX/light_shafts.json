@@ -1,0 +1,49 @@
+{
+ "image": "light_shafts.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 56,
+ "frame_h": 160,
+ "columns": 3,
+ "rows": 1,
+ "frames": 3,
+ "fps": null,
+ "loop": null,
+ "pivot": "top_left",
+ "slices": [
+  {
+   "name": "shaft_0",
+   "x": 0,
+   "y": 0,
+   "w": 56,
+   "h": 160,
+   "pivot": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "shaft_1",
+   "x": 56,
+   "y": 0,
+   "w": 56,
+   "h": 160,
+   "pivot": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "shaft_2",
+   "x": 112,
+   "y": 0,
+   "w": 56,
+   "h": 160,
+   "pivot": [
+    0.0,
+    1.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "image": "ring_R48_states.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 104,
+ "frame_h": 104,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "ring_R48_inactive",
+   "x": 0,
+   "y": 0,
+   "w": 104,
+   "h": 104,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "ring_R48_active",
+   "x": 104,
+   "y": 0,
+   "w": 104,
+   "h": 104,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "ring_R48_blocked",
+   "x": 208,
+   "y": 0,
+   "w": 104,
+   "h": 104,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "ring_R48_unstable",
+   "x": 312,
+   "y": 0,
+   "w": 104,
+   "h": 104,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

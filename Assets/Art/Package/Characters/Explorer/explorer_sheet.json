@@ -1,0 +1,1275 @@
+{
+ "image": "explorer_sheet.png",
+ "frame_size": [
+  48,
+  48
+ ],
+ "columns": 8,
+ "rows": 9,
+ "pivot": "center",
+ "pixels_per_unit": 16,
+ "faces": "right",
+ "animations": {
+  "idle_float": {
+   "row": 0,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "note": "Neutral buoyancy hover. Loops. Default state."
+  },
+  "swim_h": {
+   "row": 1,
+   "frames": 8,
+   "fps": 12,
+   "loop": true,
+   "note": "Horizontal flutter-kick swim, facing right (flipX for left)."
+  },
+  "swim_up": {
+   "row": 2,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "note": "Vertical ascent, head up."
+  },
+  "swim_down": {
+   "row": 3,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "note": "Vertical descent, head-first dive."
+  },
+  "turn": {
+   "row": 4,
+   "frames": 5,
+   "fps": 14,
+   "loop": false,
+   "note": "Facing right -> facing left through the front view. Play reversed for left -> right."
+  },
+  "interact": {
+   "row": 5,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "note": "Reach, contact (hand glow) and retract. Hand anchor drives mechanism contact."
+  },
+  "inspect": {
+   "row": 6,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "note": "Lean in and trace an inscription; looped while the text panel is open."
+  },
+  "discovery": {
+   "row": 7,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "note": "Short surprise lift with a sand-coloured glint; one-shot."
+  },
+  "startle": {
+   "row": 8,
+   "frames": 4,
+   "fps": 12,
+   "loop": false,
+   "note": "Controlled flinch for Stage 2/3 instability pulses; one-shot, never lethal."
+  }
+ },
+ "frames": 53,
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 48,
+ "frame_h": 48,
+ "fps": null,
+ "loop": null,
+ "frame_count": 53,
+ "slices": [
+  {
+   "name": "explorer_idle_float_00",
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     24,
+     29
+    ],
+    "lamp": [
+     31,
+     9
+    ]
+   }
+  },
+  {
+   "name": "explorer_idle_float_01",
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     25,
+     30
+    ],
+    "lamp": [
+     31,
+     10
+    ]
+   }
+  },
+  {
+   "name": "explorer_idle_float_02",
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     24,
+     30
+    ],
+    "lamp": [
+     31,
+     10
+    ]
+   }
+  },
+  {
+   "name": "explorer_idle_float_03",
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     23,
+     28
+    ],
+    "lamp": [
+     31,
+     9
+    ]
+   }
+  },
+  {
+   "name": "explorer_idle_float_04",
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     22,
+     27
+    ],
+    "lamp": [
+     31,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_idle_float_05",
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     22,
+     27
+    ],
+    "lamp": [
+     32,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_h_00",
+   "x": 0,
+   "y": 48,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     20,
+     26
+    ],
+    "lamp": [
+     40,
+     25
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_h_01",
+   "x": 48,
+   "y": 48,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     20,
+     27
+    ],
+    "lamp": [
+     40,
+     26
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_h_02",
+   "x": 96,
+   "y": 48,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     25
+    ],
+    "lamp": [
+     40,
+     24
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_h_03",
+   "x": 144,
+   "y": 48,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     23
+    ],
+    "lamp": [
+     40,
+     24
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_h_04",
+   "x": 192,
+   "y": 48,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     24
+    ],
+    "lamp": [
+     40,
+     25
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_h_05",
+   "x": 240,
+   "y": 48,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     25
+    ],
+    "lamp": [
+     40,
+     27
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_h_06",
+   "x": 288,
+   "y": 48,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     25
+    ],
+    "lamp": [
+     40,
+     26
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_h_07",
+   "x": 336,
+   "y": 48,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     25
+    ],
+    "lamp": [
+     40,
+     25
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_up_00",
+   "x": 0,
+   "y": 96,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     20,
+     28
+    ],
+    "lamp": [
+     30,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_up_01",
+   "x": 48,
+   "y": 96,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     23,
+     30
+    ],
+    "lamp": [
+     30,
+     9
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_up_02",
+   "x": 96,
+   "y": 96,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     23,
+     28
+    ],
+    "lamp": [
+     30,
+     7
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_up_03",
+   "x": 144,
+   "y": 96,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     20,
+     28
+    ],
+    "lamp": [
+     30,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_up_04",
+   "x": 192,
+   "y": 96,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     18,
+     27
+    ],
+    "lamp": [
+     30,
+     9
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_up_05",
+   "x": 240,
+   "y": 96,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     18,
+     25
+    ],
+    "lamp": [
+     30,
+     7
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_down_00",
+   "x": 0,
+   "y": 144,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     22,
+     19
+    ],
+    "lamp": [
+     24,
+     40
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_down_01",
+   "x": 48,
+   "y": 144,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     24,
+     20
+    ],
+    "lamp": [
+     24,
+     41
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_down_02",
+   "x": 96,
+   "y": 144,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     24,
+     18
+    ],
+    "lamp": [
+     24,
+     39
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_down_03",
+   "x": 144,
+   "y": 144,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     22,
+     19
+    ],
+    "lamp": [
+     24,
+     40
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_down_04",
+   "x": 192,
+   "y": 144,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     21
+    ],
+    "lamp": [
+     24,
+     41
+    ]
+   }
+  },
+  {
+   "name": "explorer_swim_down_05",
+   "x": 240,
+   "y": 144,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     19
+    ],
+    "lamp": [
+     24,
+     39
+    ]
+   }
+  },
+  {
+   "name": "explorer_turn_00",
+   "x": 0,
+   "y": 192,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     23,
+     29
+    ],
+    "lamp": [
+     30,
+     9
+    ]
+   }
+  },
+  {
+   "name": "explorer_turn_01",
+   "x": 48,
+   "y": 192,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     27
+    ],
+    "lamp": [
+     29,
+     7
+    ]
+   }
+  },
+  {
+   "name": "explorer_turn_02",
+   "x": 96,
+   "y": 192,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     17,
+     26
+    ],
+    "lamp": [
+     27,
+     7
+    ]
+   }
+  },
+  {
+   "name": "explorer_turn_03",
+   "x": 144,
+   "y": 192,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     19,
+     27
+    ],
+    "lamp": [
+     25,
+     7
+    ]
+   }
+  },
+  {
+   "name": "explorer_turn_04",
+   "x": 192,
+   "y": 192,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     23,
+     29
+    ],
+    "lamp": [
+     24,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_interact_00",
+   "x": 0,
+   "y": 240,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     26,
+     29
+    ],
+    "lamp": [
+     32,
+     9
+    ]
+   }
+  },
+  {
+   "name": "explorer_interact_01",
+   "x": 48,
+   "y": 240,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     30,
+     27
+    ],
+    "lamp": [
+     33,
+     10
+    ]
+   }
+  },
+  {
+   "name": "explorer_interact_02",
+   "x": 96,
+   "y": 240,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     32,
+     26
+    ],
+    "lamp": [
+     34,
+     11
+    ]
+   }
+  },
+  {
+   "name": "explorer_interact_03",
+   "x": 144,
+   "y": 240,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     32,
+     26
+    ],
+    "lamp": [
+     35,
+     11
+    ]
+   }
+  },
+  {
+   "name": "explorer_interact_04",
+   "x": 192,
+   "y": 240,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     29,
+     28
+    ],
+    "lamp": [
+     33,
+     10
+    ]
+   }
+  },
+  {
+   "name": "explorer_interact_05",
+   "x": 240,
+   "y": 240,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     26,
+     29
+    ],
+    "lamp": [
+     31,
+     9
+    ]
+   }
+  },
+  {
+   "name": "explorer_inspect_00",
+   "x": 0,
+   "y": 288,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     29,
+     29
+    ],
+    "lamp": [
+     34,
+     11
+    ]
+   }
+  },
+  {
+   "name": "explorer_inspect_01",
+   "x": 48,
+   "y": 288,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     30,
+     29
+    ],
+    "lamp": [
+     34,
+     12
+    ]
+   }
+  },
+  {
+   "name": "explorer_inspect_02",
+   "x": 96,
+   "y": 288,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     30,
+     29
+    ],
+    "lamp": [
+     34,
+     12
+    ]
+   }
+  },
+  {
+   "name": "explorer_inspect_03",
+   "x": 144,
+   "y": 288,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     29,
+     29
+    ],
+    "lamp": [
+     34,
+     11
+    ]
+   }
+  },
+  {
+   "name": "explorer_inspect_04",
+   "x": 192,
+   "y": 288,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     28,
+     28
+    ],
+    "lamp": [
+     34,
+     10
+    ]
+   }
+  },
+  {
+   "name": "explorer_inspect_05",
+   "x": 240,
+   "y": 288,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     28,
+     28
+    ],
+    "lamp": [
+     34,
+     10
+    ]
+   }
+  },
+  {
+   "name": "explorer_discovery_00",
+   "x": 0,
+   "y": 336,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     23,
+     29
+    ],
+    "lamp": [
+     31,
+     9
+    ]
+   }
+  },
+  {
+   "name": "explorer_discovery_01",
+   "x": 48,
+   "y": 336,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     29,
+     27
+    ],
+    "lamp": [
+     31,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_discovery_02",
+   "x": 96,
+   "y": 336,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     33,
+     16
+    ],
+    "lamp": [
+     30,
+     5
+    ]
+   }
+  },
+  {
+   "name": "explorer_discovery_03",
+   "x": 144,
+   "y": 336,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     32,
+     15
+    ],
+    "lamp": [
+     30,
+     5
+    ]
+   }
+  },
+  {
+   "name": "explorer_discovery_04",
+   "x": 192,
+   "y": 336,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     32,
+     22
+    ],
+    "lamp": [
+     31,
+     7
+    ]
+   }
+  },
+  {
+   "name": "explorer_discovery_05",
+   "x": 240,
+   "y": 336,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     26,
+     28
+    ],
+    "lamp": [
+     31,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_startle_00",
+   "x": 0,
+   "y": 384,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     27,
+     28
+    ],
+    "lamp": [
+     27,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_startle_01",
+   "x": 48,
+   "y": 384,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     28,
+     23
+    ],
+    "lamp": [
+     21,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_startle_02",
+   "x": 96,
+   "y": 384,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     28,
+     26
+    ],
+    "lamp": [
+     24,
+     8
+    ]
+   }
+  },
+  {
+   "name": "explorer_startle_03",
+   "x": 144,
+   "y": 384,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "anchors": {
+    "hand": [
+     24,
+     29
+    ],
+    "lamp": [
+     29,
+     8
+    ]
+   }
+  }
+ ],
+ "clips": [
+  {
+   "name": "idle_float",
+   "row": 0,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "note": "Neutral buoyancy hover. Loops. Default state."
+  },
+  {
+   "name": "swim_h",
+   "row": 1,
+   "frames": 8,
+   "fps": 12,
+   "loop": true,
+   "note": "Horizontal flutter-kick swim, facing right (flipX for left)."
+  },
+  {
+   "name": "swim_up",
+   "row": 2,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "note": "Vertical ascent, head up."
+  },
+  {
+   "name": "swim_down",
+   "row": 3,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "note": "Vertical descent, head-first dive."
+  },
+  {
+   "name": "turn",
+   "row": 4,
+   "frames": 5,
+   "fps": 14,
+   "loop": false,
+   "note": "Facing right -> facing left through the front view. Play reversed for left -> right."
+  },
+  {
+   "name": "interact",
+   "row": 5,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "note": "Reach, contact (hand glow) and retract. Hand anchor drives mechanism contact."
+  },
+  {
+   "name": "inspect",
+   "row": 6,
+   "frames": 6,
+   "fps": 8,
+   "loop": true,
+   "note": "Lean in and trace an inscription; looped while the text panel is open."
+  },
+  {
+   "name": "discovery",
+   "row": 7,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "note": "Short surprise lift with a sand-coloured glint; one-shot."
+  },
+  {
+   "name": "startle",
+   "row": 8,
+   "frames": 4,
+   "fps": 12,
+   "loop": false,
+   "note": "Controlled flinch for Stage 2/3 instability pulses; one-shot, never lethal."
+  }
+ ]
+}

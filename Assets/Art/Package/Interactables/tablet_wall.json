@@ -1,0 +1,38 @@
+{
+ "image": "tablet_wall.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 44,
+ "frame_h": 36,
+ "columns": 2,
+ "rows": 1,
+ "frames": 2,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "wall_tablet_idle",
+   "x": 0,
+   "y": 0,
+   "w": 44,
+   "h": 36,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "wall_tablet_read",
+   "x": 44,
+   "y": 0,
+   "w": 44,
+   "h": 36,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

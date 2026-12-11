@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 447290ab53ade4445abe748a7dcffba2, type: 3}
+  m_Name: UiSkin
+  m_EditorClassIdentifier: BeneathTheTide.Runtime::BeneathTheTide.UiSkin
+  logoEnglish: {fileID: 183738998, guid: 7ec6e6b33c8c6764f926f8e88db978ac, type: 3}
+  panelDark: {fileID: 21300000, guid: d2d5e1e6049cdd141a97367de7627d6f, type: 3}
+  panelInscription: {fileID: 21300000, guid: b489d8b7b8f868f478b8978503153f6a, type: 3}
+  panelAlert: {fileID: 21300000, guid: e68ce865166195848ada2f27fd9d4a9f, type: 3}
+  buttonNormal: {fileID: 21300000, guid: b894172e52958ed42b99a266804bcef0, type: 3}
+  buttonHover: {fileID: 21300000, guid: c8efe89deed1dbe4097da0690115fefc, type: 3}
+  buttonSelected: {fileID: 21300000, guid: 48c7ef6f152a7ff46989cd5a8a0b8f99, type: 3}
+  buttonPressed: {fileID: 21300000, guid: 8c5f028b91bf2a3429e80231370615b6, type: 3}
+  buttonDisabled: {fileID: 21300000, guid: 2a9125d5e0d00e843afc7ea2678a481b, type: 3}
+  stageDivider: {fileID: 21300000, guid: 321f59e4271fd194a9b7494ea19a15cc, type: 3}

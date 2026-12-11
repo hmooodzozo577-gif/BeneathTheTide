@@ -1,0 +1,82 @@
+{
+ "image": "debris_chips.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 24,
+ "frame_h": 32,
+ "columns": 6,
+ "rows": 1,
+ "frames": 6,
+ "fps": 12,
+ "loop": false,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "debris_chips_00",
+   "x": 0,
+   "y": 0,
+   "w": 24,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "debris_chips_01",
+   "x": 24,
+   "y": 0,
+   "w": 24,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "debris_chips_02",
+   "x": 48,
+   "y": 0,
+   "w": 24,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "debris_chips_03",
+   "x": 72,
+   "y": 0,
+   "w": 24,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "debris_chips_04",
+   "x": 96,
+   "y": 0,
+   "w": 24,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "debris_chips_05",
+   "x": 120,
+   "y": 0,
+   "w": 24,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

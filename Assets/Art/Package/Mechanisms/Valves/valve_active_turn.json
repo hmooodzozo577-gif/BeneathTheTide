@@ -1,0 +1,115 @@
+{
+ "image": "valve_active_turn.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 40,
+ "frame_h": 40,
+ "columns": 9,
+ "rows": 1,
+ "frames": 9,
+ "fps": 12,
+ "loop": false,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "valve_active_turn_00",
+   "x": 0,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active_turn_01",
+   "x": 40,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active_turn_02",
+   "x": 80,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active_turn_03",
+   "x": 120,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active_turn_04",
+   "x": 160,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active_turn_05",
+   "x": 200,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active_turn_06",
+   "x": 240,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active_turn_07",
+   "x": 280,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active_turn_08",
+   "x": 320,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

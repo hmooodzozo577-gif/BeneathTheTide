@@ -1,0 +1,60 @@
+{
+ "image": "bubble_pop.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 13,
+ "frame_h": 13,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": 14,
+ "loop": false,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "bubble_pop_00",
+   "x": 0,
+   "y": 0,
+   "w": 13,
+   "h": 13,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_pop_01",
+   "x": 13,
+   "y": 0,
+   "w": 13,
+   "h": 13,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_pop_02",
+   "x": 26,
+   "y": 0,
+   "w": 13,
+   "h": 13,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "bubble_pop_03",
+   "x": 39,
+   "y": 0,
+   "w": 13,
+   "h": 13,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

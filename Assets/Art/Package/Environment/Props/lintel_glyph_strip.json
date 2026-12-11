@@ -1,0 +1,27 @@
+{
+ "image": "lintel_glyph_strip.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 80,
+ "frame_h": 18,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "lintel_glyph_strip",
+   "x": 0,
+   "y": 0,
+   "w": 80,
+   "h": 18,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

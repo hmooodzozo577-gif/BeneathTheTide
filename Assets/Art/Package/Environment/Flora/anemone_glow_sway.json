@@ -1,0 +1,60 @@
+{
+ "image": "anemone_glow_sway.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 22,
+ "frame_h": 20,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": 6,
+ "loop": true,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "anemone_glow_sway_00",
+   "x": 0,
+   "y": 0,
+   "w": 22,
+   "h": 20,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "anemone_glow_sway_01",
+   "x": 22,
+   "y": 0,
+   "w": 22,
+   "h": 20,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "anemone_glow_sway_02",
+   "x": 44,
+   "y": 0,
+   "w": 22,
+   "h": 20,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "anemone_glow_sway_03",
+   "x": 66,
+   "y": 0,
+   "w": 22,
+   "h": 20,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

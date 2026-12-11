@@ -1,0 +1,60 @@
+{
+ "image": "kelp_tall_sway.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 18,
+ "frame_h": 44,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": 6,
+ "loop": true,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "kelp_tall_sway_00",
+   "x": 0,
+   "y": 0,
+   "w": 18,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "kelp_tall_sway_01",
+   "x": 18,
+   "y": 0,
+   "w": 18,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "kelp_tall_sway_02",
+   "x": 36,
+   "y": 0,
+   "w": 18,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  },
+  {
+   "name": "kelp_tall_sway_03",
+   "x": 54,
+   "y": 0,
+   "w": 18,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "image": "fish_school_swim.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 14,
+ "frame_h": 8,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": 8,
+ "loop": true,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "fish_school_swim_00",
+   "x": 0,
+   "y": 0,
+   "w": 14,
+   "h": 8,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "fish_school_swim_01",
+   "x": 14,
+   "y": 0,
+   "w": 14,
+   "h": 8,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "fish_school_swim_02",
+   "x": 28,
+   "y": 0,
+   "w": 14,
+   "h": 8,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "fish_school_swim_03",
+   "x": 42,
+   "y": 0,
+   "w": 14,
+   "h": 8,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

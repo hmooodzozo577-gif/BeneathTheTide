@@ -1,0 +1,60 @@
+{
+ "image": "completion_pips_0-3.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 30,
+ "frame_h": 11,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "completion_0",
+   "x": 0,
+   "y": 0,
+   "w": 30,
+   "h": 11,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "completion_1",
+   "x": 30,
+   "y": 0,
+   "w": 30,
+   "h": 11,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "completion_2",
+   "x": 60,
+   "y": 0,
+   "w": 30,
+   "h": 11,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "completion_3",
+   "x": 90,
+   "y": 0,
+   "w": 30,
+   "h": 11,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

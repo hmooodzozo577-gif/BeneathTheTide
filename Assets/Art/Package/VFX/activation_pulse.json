@@ -1,0 +1,104 @@
+{
+ "image": "activation_pulse.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 64,
+ "frame_h": 64,
+ "columns": 8,
+ "rows": 1,
+ "frames": 8,
+ "fps": 14,
+ "loop": false,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "activation_pulse_00",
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "activation_pulse_01",
+   "x": 64,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "activation_pulse_02",
+   "x": 128,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "activation_pulse_03",
+   "x": 192,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "activation_pulse_04",
+   "x": 256,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "activation_pulse_05",
+   "x": 320,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "activation_pulse_06",
+   "x": 384,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "activation_pulse_07",
+   "x": 448,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

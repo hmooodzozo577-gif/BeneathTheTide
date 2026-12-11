@@ -1,0 +1,60 @@
+{
+ "image": "core_ring_middle_R96.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 198,
+ "frame_h": 198,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "core_ring_middle_inactive",
+   "x": 0,
+   "y": 0,
+   "w": 198,
+   "h": 198,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "core_ring_middle_active",
+   "x": 198,
+   "y": 0,
+   "w": 198,
+   "h": 198,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "core_ring_middle_blocked",
+   "x": 396,
+   "y": 0,
+   "w": 198,
+   "h": 198,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "core_ring_middle_unstable",
+   "x": 594,
+   "y": 0,
+   "w": 198,
+   "h": 198,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

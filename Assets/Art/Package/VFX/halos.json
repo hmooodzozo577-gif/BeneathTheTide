@@ -1,0 +1,71 @@
+{
+ "image": "halos.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 50,
+ "frame_h": 50,
+ "columns": 5,
+ "rows": 1,
+ "frames": 5,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "halo_cyan_L",
+   "x": 0,
+   "y": 0,
+   "w": 50,
+   "h": 50,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "halo_cyan_S",
+   "x": 50,
+   "y": 0,
+   "w": 50,
+   "h": 50,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "halo_amber",
+   "x": 100,
+   "y": 0,
+   "w": 50,
+   "h": 50,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "halo_white",
+   "x": 150,
+   "y": 0,
+   "w": 50,
+   "h": 50,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "halo_red",
+   "x": 200,
+   "y": 0,
+   "w": 50,
+   "h": 50,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

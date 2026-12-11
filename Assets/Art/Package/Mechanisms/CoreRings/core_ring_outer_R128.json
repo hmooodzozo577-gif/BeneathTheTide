@@ -1,0 +1,60 @@
+{
+ "image": "core_ring_outer_R128.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 262,
+ "frame_h": 262,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "core_ring_outer_inactive",
+   "x": 0,
+   "y": 0,
+   "w": 262,
+   "h": 262,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "core_ring_outer_active",
+   "x": 262,
+   "y": 0,
+   "w": 262,
+   "h": 262,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "core_ring_outer_blocked",
+   "x": 524,
+   "y": 0,
+   "w": 262,
+   "h": 262,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "core_ring_outer_unstable",
+   "x": 786,
+   "y": 0,
+   "w": 262,
+   "h": 262,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

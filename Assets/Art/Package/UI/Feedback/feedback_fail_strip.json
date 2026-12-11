@@ -1,0 +1,60 @@
+{
+ "image": "feedback_fail_strip.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 32,
+ "frame_h": 32,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": 12,
+ "loop": false,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "feedback_fail_strip_00",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "feedback_fail_strip_01",
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "feedback_fail_strip_02",
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "feedback_fail_strip_03",
+   "x": 96,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

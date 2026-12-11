@@ -1,0 +1,38 @@
+{
+ "image": "seal_socket.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 16,
+ "frame_h": 16,
+ "columns": 2,
+ "rows": 1,
+ "frames": 2,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "socket_empty",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "socket_filled",
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

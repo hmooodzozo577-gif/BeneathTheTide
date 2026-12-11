@@ -1,0 +1,82 @@
+{
+ "image": "jelly_drift.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 16,
+ "frame_h": 24,
+ "columns": 6,
+ "rows": 1,
+ "frames": 6,
+ "fps": 8,
+ "loop": true,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "jelly_drift_00",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "jelly_drift_01",
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "jelly_drift_02",
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "jelly_drift_03",
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "jelly_drift_04",
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "jelly_drift_05",
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

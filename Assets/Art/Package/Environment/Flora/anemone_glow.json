@@ -1,0 +1,27 @@
+{
+ "image": "anemone_glow.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 22,
+ "frame_h": 20,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "anemone_glow",
+   "x": 0,
+   "y": 0,
+   "w": 22,
+   "h": 20,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

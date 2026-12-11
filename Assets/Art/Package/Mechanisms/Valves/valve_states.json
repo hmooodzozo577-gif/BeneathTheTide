@@ -1,0 +1,60 @@
+{
+ "image": "valve_states.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 40,
+ "frame_h": 40,
+ "columns": 4,
+ "rows": 1,
+ "frames": 4,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "valve_inactive",
+   "x": 0,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_active",
+   "x": 40,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_blocked",
+   "x": 80,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "valve_unstable",
+   "x": 120,
+   "y": 0,
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

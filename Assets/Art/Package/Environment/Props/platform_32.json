@@ -1,0 +1,27 @@
+{
+ "image": "platform_32.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 32,
+ "frame_h": 14,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "platform_32",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 14,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

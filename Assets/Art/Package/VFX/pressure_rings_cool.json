@@ -1,0 +1,82 @@
+{
+ "image": "pressure_rings_cool.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 64,
+ "frame_h": 64,
+ "columns": 6,
+ "rows": 1,
+ "frames": 6,
+ "fps": 8,
+ "loop": true,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "pressure_rings_cool_00",
+   "x": 0,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_rings_cool_01",
+   "x": 64,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_rings_cool_02",
+   "x": 128,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_rings_cool_03",
+   "x": 192,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_rings_cool_04",
+   "x": 256,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_rings_cool_05",
+   "x": 320,
+   "y": 0,
+   "w": 64,
+   "h": 64,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

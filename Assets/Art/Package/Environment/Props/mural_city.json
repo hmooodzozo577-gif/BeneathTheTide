@@ -1,0 +1,27 @@
+{
+ "image": "mural_city.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 56,
+ "frame_h": 34,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "mural_city",
+   "x": 0,
+   "y": 0,
+   "w": 56,
+   "h": 34,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "image": "rotation_arc.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 44,
+ "frame_h": 44,
+ "columns": 8,
+ "rows": 1,
+ "frames": 8,
+ "fps": 14,
+ "loop": false,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "rotation_arc_00",
+   "x": 0,
+   "y": 0,
+   "w": 44,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "rotation_arc_01",
+   "x": 44,
+   "y": 0,
+   "w": 44,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "rotation_arc_02",
+   "x": 88,
+   "y": 0,
+   "w": 44,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "rotation_arc_03",
+   "x": 132,
+   "y": 0,
+   "w": 44,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "rotation_arc_04",
+   "x": 176,
+   "y": 0,
+   "w": 44,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "rotation_arc_05",
+   "x": 220,
+   "y": 0,
+   "w": 44,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "rotation_arc_06",
+   "x": 264,
+   "y": 0,
+   "w": 44,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "rotation_arc_07",
+   "x": 308,
+   "y": 0,
+   "w": 44,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}

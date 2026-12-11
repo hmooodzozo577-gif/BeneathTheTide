@@ -1,0 +1,27 @@
+{
+ "image": "pillar_broken_b.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 24,
+ "frame_h": 44,
+ "columns": 1,
+ "rows": 1,
+ "frames": 1,
+ "fps": null,
+ "loop": null,
+ "pivot": "bottom",
+ "slices": [
+  {
+   "name": "pillar_broken_b",
+   "x": 0,
+   "y": 0,
+   "w": 24,
+   "h": 44,
+   "pivot": [
+    0.5,
+    0.0
+   ]
+  }
+ ]
+}

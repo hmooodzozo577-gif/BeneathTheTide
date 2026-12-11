@@ -1,0 +1,82 @@
+{
+ "image": "pressure_warning.png",
+ "ppu": 16,
+ "filter": "Point",
+ "compression": "None",
+ "frame_w": 48,
+ "frame_h": 48,
+ "columns": 6,
+ "rows": 1,
+ "frames": 6,
+ "fps": 10,
+ "loop": true,
+ "pivot": "center",
+ "slices": [
+  {
+   "name": "pressure_warning_00",
+   "x": 0,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_warning_01",
+   "x": 48,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_warning_02",
+   "x": 96,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_warning_03",
+   "x": 144,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_warning_04",
+   "x": 192,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "name": "pressure_warning_05",
+   "x": 240,
+   "y": 0,
+   "w": 48,
+   "h": 48,
+   "pivot": [
+    0.5,
+    0.5
+   ]
+  }
+ ]
+}
